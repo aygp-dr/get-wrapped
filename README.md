@@ -38,10 +38,10 @@ Set your model credentials:
 **Anthropic Example:**
 
 ```bash
-export MODEL_API_URL="https://api.anthropic.com/v1/complete"
+export MODEL_API_URL="https://api.anthropic.com/v1/messages"
 export MODEL_API_KEY="sk-xxxx"
-export MODEL_NAME="claude-sonnet-4"      # optional
-
+export MODEL_NAME="claude-sonnet-4-20250514"  # optional
+```
 
 **OpenAI Example:**
 
@@ -49,9 +49,6 @@ export MODEL_NAME="claude-sonnet-4"      # optional
 export MODEL_API_URL="https://api.openai.com/v1/chat/completions"
 export MODEL_API_KEY="sk-xxxx"
 export MODEL_NAME="gpt-4.1-mini"  # optional
-```
-
-
 ```
 
 > For local development, you can also use a `.env` file and `python-dotenv`.
@@ -73,8 +70,11 @@ summary = {
 
 wrapped_text = generate_wrapped(summary)
 print(wrapped_text)
+```
 
-Output - 
+**Output:**
+
+```markdown
 # 🏃‍♀️ Your Activity Recap
 
 ## **Total Sessions** 📊
